@@ -24,7 +24,7 @@ Website EJAS Print and Stationery dibuat sebagai media informasi dan promosi tok
 
 Website EJAS dikembangkan menggunakan:
 
-- HTML:Untuk menyusun struktur dan isi halaman website.
+- HTML: Untuk menyusun struktur dan isi halaman website.
 - CSS: Untuk mengatur tampilan, warna, tata letak, dan desain website.
 
 ## Halaman Website
@@ -136,4 +136,4 @@ Kami juga belajar untuk lebih teliti dalam menulis kode dan memperbaiki kesalaha
 
 Dalam pengerjaan website EJAS, kami menggunakan AI sebagai alat bantu untuk memahami kode HTML dan CSS serta membantu menemukan dan memperbaiki kesalahan pada kode.
 
-AI membantu kami ketika mengalami kesulitan selama proses pengembangan website. Namun, hasil yang diberikan tetap kami sesuaikan dengan kebutuhan dan konsep website EJAS
+AI membantu kami ketika mengalami kesulitan selama proses pengembangan website. Namun, hasil yang diberikan tetap kami sesuaikan dengan kebutuhan dan konsep website EJAS.
