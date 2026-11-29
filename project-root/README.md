@@ -66,14 +66,16 @@ Untuk membuka website EJAS melalui Visual Studio Code, ikuti langkah-langkah ber
 
 1. Buka folder proyek EJAS di Visual Studio Code.
 2. Pastikan extension Live Server sudah terpasang.
-3. Buka file index.html`.
+3. Buka file index.html.
 4. Klik kanan pada area editor yang kosong.
-5. Pilih Open with Live Server**.
+5. Pilih Open with Live Server.
 6. Website akan terbuka melalui browser.
 
 ## Struktur Folder
 
 Berikut adalah struktur folder yang digunakan dalam proyek website EJAS Print and Stationery:
+
+text
 ejas-print-and-stationary/
 └── project-root/
     ├── index.html
